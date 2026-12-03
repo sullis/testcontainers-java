@@ -208,6 +208,10 @@
   - changed-files:
     - any-glob-to-any-file:
       - modules/redpanda/**/*
+"modules/rustfs":
+  - changed-files:
+    - any-glob-to-any-file:
+      - modules/rustfs/**/*
 "modules/scylladb":
   - changed-files:
     - any-glob-to-any-file:

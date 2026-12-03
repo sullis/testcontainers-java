@@ -59,6 +59,7 @@ body:
         - QuestDB
         - RabbitMQ
         - Redpanda
+        - RustFS
         - ScyllaDB
         - Selenium
         - Solace

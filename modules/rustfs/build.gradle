@@ -1,0 +1,7 @@
+description = "Testcontainers :: RustFS"
+
+dependencies {
+    api project(':testcontainers')
+
+    testImplementation 'software.amazon.awssdk:s3:2.31.1'
+}
