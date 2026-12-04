@@ -93,6 +93,7 @@ updates:
       - "/modules/qdrant"
       - "/modules/questdb"
       - "/modules/rabbitmq"
+      - "/modules/rustfs"
       - "/modules/scylladb"
       - "/modules/tidb"
       - "/modules/timeplus"
